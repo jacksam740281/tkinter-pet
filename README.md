@@ -1,4 +1,4 @@
-一个可爱的基于python的tk的屏幕宠物
+一个可爱的基于python的tk的屏幕宠物（至少Windows10以上操作系统）
 
 正常状态
 <img width="505" height="552" alt="Screenshot_1" src="https://github.com/user-attachments/assets/3271fb0e-247b-4724-a456-e0e8717bfd2b" />
